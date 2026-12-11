@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glass Countdown</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="widget" id="main-widget">
+
+        <div class="header">
+            <div class="status">
+                <span class="status-dot"></span>
+                COUNTDOWN
+            </div>
+            <button class="settings" id="settings-button" title="Ayarlar">✦</button>
+        </div>
+
+        <div class="title" id="countdown-title">Hedefime Kalan Süre</div>
+
+        <div class="countdown">
+
+            <div class="time-box">
+                <span id="days">000</span>
+                <small>GÜN</small>
+            </div>
+
+            <div class="separator">:</div>
+
+            <div class="time-box">
+                <span id="hours">00</span>
+                <small>SAAT</small>
+            </div>
+
+            <div class="separator">:</div>
+
+            <div class="time-box">
+                <span id="minutes">00</span>
+                <small>DAKİKA</small>
+            </div>
+
+            <div class="separator">:</div>
+
+            <div class="time-box">
+                <span id="seconds">00</span>
+                <small>SANİYE</small>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            <span>HEDEF TARİHİ</span>
+            <span id="target-date">Belirlenmedi</span>
+        </div>
+
+    </div>
+
+    <!-- AYARLAR PANELİ -->
+    <div class="settings-panel" id="settings-panel">
+
+        <div class="settings-header">
+            <span>WIDGET AYARLARI</span>
+            <button id="close-settings">✕</button>
+        </div>
+
+        <label for="title-input">Geri sayım başlığı</label>
+        <input
+            type="text"
+            id="title-input"
+            maxlength="60"
+            placeholder="Örn: DGS Sınavına Kalan Süre"
+        >
+
+        <label for="date-input">Hedef tarih ve saat</label>
+        <input type="datetime-local" id="date-input">
+
+        <button id="save-settings">AYARLARI KAYDET</button>
+
+        <div id="settings-message"></div>
+
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

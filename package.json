@@ -1,0 +1,21 @@
+{
+  "name": "glass-countdown",
+  "version": "1.0.0",
+  "description": "Windows Glass Countdown Widget",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+},
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.glasscountdown.widget",
+    "productName": "Glass Countdown",
+    "win": {
+        "target": "nsis"
+    }
+}
+}

@@ -1,0 +1,219 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background: transparent;
+    font-family: "Segoe UI", sans-serif;
+    color: #ffffff;
+}
+
+.widget,
+.settings-panel {
+    width: 100%;
+    height: 100%;
+    max-height: 100%;
+    overflow: hidden;
+    padding: 22px;
+    border-radius: 22px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(45, 55, 75, 0.92),
+        rgba(12, 17, 30, 0.96)
+    );
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.30),
+        inset 0 1px 2px rgba(255, 255, 255, 0.18);
+
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+
+    -webkit-app-region: drag;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.status {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #9daec8;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    background: #55d6a2;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #55d6a2;
+}
+
+.settings {
+    color: #9daec8;
+    font-size: 17px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    -webkit-app-region: no-drag;
+}
+
+.settings:hover {
+    color: #ffffff;
+}
+
+.title {
+    margin-top: 19px;
+    font-size: 14px;
+    color: #c4cbd8;
+    letter-spacing: 0.5px;
+}
+
+.countdown {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 12px;
+}
+
+.time-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.time-box span {
+    font-size: 35px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #ffffff;
+    font-variant-numeric: tabular-nums;
+}
+
+.time-box small {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: #8495af;
+}
+
+.separator {
+    font-size: 25px;
+    color: #60718b;
+    margin-top: -15px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 17px;
+    padding-top: 11px;
+    border-top: 1px solid rgba(255, 255, 255, 0.10);
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #8797af;
+}
+
+#target-date {
+    color: #c5d6ef;
+}
+
+/* AYARLAR PANELİ */
+
+.settings-panel {
+    display: none;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.settings-panel.active {
+    display: flex;
+}
+
+.settings-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    color: #9daec8;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.settings-header button {
+    background: transparent;
+    border: none;
+    color: #c4cbd8;
+    font-size: 18px;
+    cursor: pointer;
+    -webkit-app-region: no-drag;
+}
+
+.settings-panel label {
+    font-size: 12px;
+    color: #c4cbd8;
+}
+
+.settings-panel input {
+    width: 100%;
+    padding: 11px;
+    border-radius: 9px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    outline: none;
+    font-family: inherit;
+    -webkit-app-region: no-drag;
+}
+
+.settings-panel input:focus {
+    border-color: #7ba8df;
+}
+
+.settings-panel input::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+}
+
+#save-settings {
+    margin-top: 8px;
+    padding: 12px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #527fb5, #345780);
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    -webkit-app-region: no-drag;
+}
+
+#save-settings:hover {
+    background: linear-gradient(135deg, #6393cc, #426b9d);
+}
+
+#close-settings {
+    -webkit-app-region: no-drag;
+}
+
+#settings-message {
+    font-size: 11px;
+    color: #55d6a2;
+    text-align: center;
+}
